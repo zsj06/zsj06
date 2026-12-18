@@ -24,7 +24,7 @@
 ## 🛠️ 技术栈 / Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,redis,kafka,go,vue,docker,mysql,linux,git,github,idea&perline=12" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,redis,kafka,rabbitmq,nginx,docker,linux,git,idea&perline=12" alt="tech stack" />
 </div>
 
 ## 📊 GitHub 数据 / GitHub Stats
