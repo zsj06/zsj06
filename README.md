@@ -38,10 +38,6 @@
   <img src="https://streak-stats.demolab.com?user=zsj06&hide_border=true&background=0D1117&ring=00F0FF&fire=FF6AC1&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zsj06&bg_color=0D1117&color=00F0FF&line=FF6AC1&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" />
-</div>
-
 ## 🐍 贡献贪吃蛇 / Contribution Snake
 
 <div align="center">
