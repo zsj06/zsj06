@@ -38,6 +38,12 @@
   <img src="https://streak-stats.demolab.com?user=zsj06&hide_border=true&background=0D1117&ring=00F0FF&fire=FF6AC1&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak" />
 </div>
 
+## 🗓️ 贡献热度图 / Contribution Heatmap
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/zsj06/zsj06/main/assets/contribution-heatmap.svg" alt="contribution heatmap" />
+</div>
+
 ## 🐍 贡献贪吃蛇 / Contribution Snake
 
 <div align="center">
