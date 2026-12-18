@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=zsj06&fontAlign=50&fontAlignY=50&fontSize=72&fontColor=00F0FF&animation=twinkling" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=zsj06&fontAlign=50&fontAlignY=38&fontSize=72&fontColor=00F0FF&desc=Java%20%7C%20Go%20%7C%20Backend%20Developer&descAlign=50&descAlignY=58&descSize=18&animation=twinkling" alt="header" />
 
 <a href="https://github.com/zsj06">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi%2C%20I%27m%20zsj06%20%F0%9F%91%8B;Java%20%7C%20Spring%20%7C%20Redis%20%7C%20Kafka;Go%20%7C%20Vue%20%7C%20Docker;%E7%83%AD%E7%88%B1%E6%8A%80%E6%9C%AF%E7%9A%84%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%E8%80%85%20%E2%9C%A8;Keep%20it%20simple%2C%20make%20it%20work." alt="Typing SVG" />
