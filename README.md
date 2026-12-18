@@ -27,16 +27,6 @@
   <img src="https://skillicons.dev/icons?i=java,spring,redis,kafka,go,vue,docker,mysql,linux,git,github,idea&perline=12" alt="tech stack" />
 </div>
 
-## 🚀 我的项目 / Featured Project
-
-<div align="center">
-  <a href="https://github.com/zsj06/wzj-signin-local">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zsj06&repo=wzj-signin-local&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=FF6AC1&text_color=C9D1D9" alt="wzj-signin-local" />
-  </a>
-</div>
-
-**wzj-signin-local** — 本地文件存储版微助教签到助手（Go）：移除 Redis 依赖，所有运行状态保存在本地 `data/store.json`，支持 Docker 部署，开箱即用。基于 [Azuka753/wzj_sign_public](https://github.com/Azuka753/wzj_sign_public) 改造。
-
 ## 📊 GitHub 数据 / GitHub Stats
 
 <div align="center">
