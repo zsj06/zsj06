@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="810" height="188" viewBox="0 0 810 188" role="img" aria-label="zsj06 contribution heatmap">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
 <rect x="0.5" y="0.5" width="809" height="187" rx="12" fill="#0D1117" stroke="#21262D"/>
-<text x="46" y="27" fill="#C9D1D9" font-size="14" font-weight="600">zsj06 · <tspan fill="#00F0FF">53</tspan> contributions in the last year</text>
+<text x="46" y="27" fill="#C9D1D9" font-size="14" font-weight="600">zsj06 · <tspan fill="#00F0FF">55</tspan> contributions in the last year</text>
 <text x="38" y="69" fill="#8B949E" font-size="10" text-anchor="end">Mon</text>
 <text x="38" y="97" fill="#8B949E" font-size="10" text-anchor="end">Wed</text>
 <text x="38" y="125" fill="#8B949E" font-size="10" text-anchor="end">Fri</text>
@@ -381,7 +381,8 @@
 <rect x="760" y="102" width="11" height="11" rx="2" fill="#00F0FF"><title>2026-12-17: 10 contributions</title></rect>
 <rect x="760" y="116" width="11" height="11" rx="2" fill="#00F0FF"><title>2026-12-18: 15 contributions</title></rect>
 <rect x="760" y="130" width="11" height="11" rx="2" fill="#00F0FF"><title>2026-12-19: 9 contributions</title></rect>
-<rect x="774" y="46" width="11" height="11" rx="2" fill="#161B22"><title>2026-12-20: 0 contributions</title></rect>
+<rect x="774" y="46" width="11" height="11" rx="2" fill="#0b5666"><title>2026-12-20: 1 contribution</title></rect>
+<rect x="774" y="60" width="11" height="11" rx="2" fill="#0b5666"><title>2026-12-21: 1 contribution</title></rect>
 <text x="660" y="167" fill="#8B949E" font-size="10">Less</text>
 <rect x="692" y="158" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="706" y="158" width="11" height="11" rx="2" fill="#0b5666"/>
